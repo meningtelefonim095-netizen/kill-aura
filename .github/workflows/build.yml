@@ -12,7 +12,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.12'
-      - run: gradle build
+      
+      - run: unzip -o "$(ls *.zip | tail -1)"
       - uses: actions/upload-artifact@v4
         with:
           name: OlovUz-jar
